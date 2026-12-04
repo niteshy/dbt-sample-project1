@@ -1,10 +1,11 @@
+-- Walkthrough note: this mart is what we run next.
 with customers as (
     select *
     from {{ ref('stg_customers') }}
 ),
 orders as (
     select *
-    from {{ ref('stg_orders') }}-- Walkthrough note: this mart is what we run next.
+    from {{ ref('stg_orders') }}
 
 ),
 payments as (
