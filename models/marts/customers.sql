@@ -4,7 +4,8 @@ with customers as (
 ),
 orders as (
     select *
-    from {{ ref('stg_orders') }}
+    from {{ ref('stg_orders') }}-- Walkthrough note: this mart is what we run next.
+
 ),
 payments as (
     select *
